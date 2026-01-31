@@ -156,7 +156,8 @@ export default function Hero() {
                 <div className="mt-6 rounded-2xl border border-white/10 bg-black/30 px-4 py-4">
                   <div className="text-sm font-semibold">Now building</div>
                   <div className="mt-1 text-sm text-white/60">
-                    A space-themed portfolio with a private dashboard and voice assistant page.
+                    Actively building and shipping production-ready apps with Next.js, Clerk authentication,
+                    and real-world API integrations.
                   </div>
                 </div>
               </div>
